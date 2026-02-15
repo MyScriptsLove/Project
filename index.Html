@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EPIC GAMES | Окремо HTML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="particles"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+                    <circle cx="12" cy="12" r="4"/>
+                </svg>
+                EPIC GAMES
+            </div>
+            <div class="nav-links">
+                <a href="#">Крамниця</a>
+                <a href="#">Бібліотека</a>
+                <a href="#">Друзі</a>
+                <a href="#">Unreal Engine</a>
+                <a href="#">Новини</a>
+            </div>
+            <div class="nav-actions">
+                <button class="search-btn">🔍</button>
+                <button class="cart-btn">🛒</button>
+                <button class="login-btn">Увійти</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main">
+        <!-- Карусель -->
+        <div class="carousel">
+            <div class="carousel-arrows">
+                <div class="carousel-arrow" id="prevSlide">←</div>
+                <div class="carousel-arrow" id="nextSlide">→</div>
+            </div>
+            <div class="carousel-item" id="carouselItem">
+                <div class="carousel-content">
+                    <div class="carousel-label">БЕЗКОШТОВНО</div>
+                    <h1 class="carousel-title">Red Dead Redemption</h1>
+                    <p class="carousel-desc">Артур Морган та банда Датча ван дер Лінде змушені тікати від закону в самому серці Америки.</p>
+                    <button class="carousel-btn" id="getFreeBtn">Отримати безкоштовно</button>
+                </div>
+                <div class="carousel-image">🤠</div>
+            </div>
+            <div class="carousel-nav" id="carouselNav">
+                <div class="carousel-dot active" data-slide="0"></div>
+                <div class="carousel-dot" data-slide="1"></div>
+                <div class="carousel-dot" data-slide="2"></div>
+            </div>
+        </div>
+
+        <!-- Категорії -->
+        <div class="categories">
+            <span class="category" data-category="all">Всі ігри</span>
+            <span class="category" data-category="free">Безкоштовні</span>
+            <span class="category" data-category="sale">Зі знижкою</span>
+            <span class="category" data-category="new">Новинки</span>
+            <span class="category" data-category="popular">Популярне</span>
+            <span class="category" data-category="openworld">Відкритий світ</span>
+            <span class="category" data-category="multiplayer">Мультиплеєр</span>
+        </div>
+
+        <!-- Рекомендації -->
+        <div class="section-header">
+            <h2 class="section-title">Рекомендуємо</h2>
+            <a href="#" class="section-link">Дивитись всі →</a>
+        </div>
+
+        <div class="games-grid" id="gamesGrid">
+            <!-- Тут будуть ігри через JS -->
+        </div>
+
+        <!-- Банер -->
+        <div class="banner" id="banner">
+            <div class="banner-content">
+                <h2>Unreal Engine 5</h2>
+                <p>Створюйте неймовірні світи разом з Epic Games</p>
+            </div>
+            <button class="banner-btn" id="learnMoreBtn">Дізнатись більше</button>
+        </div>
+
+        <!-- Популярне -->
+        <div class="section-header">
+            <h2 class="section-title">Популярне</h2>
+            <a href="#" class="section-link">Дивитись всі →</a>
+        </div>
+
+        <div class="games-grid" id="popularGrid">
+            <!-- Тут будуть популярні ігри через JS -->
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Epic Games</h4>
+                <ul>
+                    <li><a href="#">Про нас</a></li>
+                    <li><a href="#">Кар'єра</a></li>
+                    <li><a href="#">Unreal Engine</a></li>
+                    <li><a href="#">Медіа</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Підтримка</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Зв'язатися з нами</a></li>
+                    <li><a href="#">Повернення</a></li>
+                    <li><a href="#">Служба підтримки</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Правові документи</h4>
+                <ul>
+                    <li><a href="#">Умови використання</a></li>
+                    <li><a href="#">Політика конфіденційності</a></li>
+                    <li><a href="#">Cookies</a></li>
+                    <li><a href="#">Ліцензії</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Соціальні мережі</h4>
+                <ul>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 Epic Games, Inc. Всі права захищені.</span>
+            <div class="social-links">
+                <a href="#">𝕏</a>
+                <a href="#">📘</a>
+                <a href="#">📷</a>
+                <a href="#">▶️</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
